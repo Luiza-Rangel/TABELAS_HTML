@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table{
+    border: 2px solid blue;
+    background: gray;
+    margin: 25px auto;
+}
+
+th{
+    color: purple;
+    background-color: aqua;
+    
+}
+
+td{
+     border: 2px solid black;
+     width: 300px;
+     text-align: center;
+}
